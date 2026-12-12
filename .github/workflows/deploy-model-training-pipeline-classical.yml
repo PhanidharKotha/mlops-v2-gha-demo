@@ -33,7 +33,7 @@ jobs:
       needs: [get-config,register-environment,register-dataset]
       uses: CoursesTF/mlops-templates/.github/workflows/create-compute.yml@main
       with:
-        cluster_name: cpu-cluster
+        cluster_name: cpu-cluster68268663
         size: Standard_E4ds_v4
         min_instances: 0
         max_instances: 4
